@@ -1,56 +1,95 @@
-# 👋 Hi, I'm Lokeswar Reddy
-
-🚀 Open Source Enthusiast | Cybersecurity Explorer | SDE Aspirant  
-💻 Passionate about building secure and efficient systems  
-🔍 Interested in contributing to impactful open-source projects  
+<h1 align="center">Hi 👋, I'm Loki</h1>
+<h3 align="center">Cybersecurity Engineer | Pentester | Security Tool Developer</h3>
 
 ---
 
-## 🌍 Open Source Focus
+## 🛡️ About Me
 
-I am actively contributing to open-source projects and continuously improving my skills through collaboration, code reviews, and real-world problem solving.
-
-### 🎯 Areas of Interest
-- Cybersecurity tools
-- Encryption & Cryptography
-- Backend Development
-- AI/ML systems
-- System-level programming
+- 🔐 Passionate about Offensive Security & Ethical Hacking
+- 💻 Focused on Penetration Testing & Security Tool Development
+- 🧠 Strong foundation in Networking, Cryptography & System Security
+- 🚀 Preparing for Cybersecurity & Pentesting Roles
+- 🧩 Love breaking systems to make them secure
 
 ---
 
-## 🛠 Tech Stack
+## ⚔️ Offensive Security Skills
 
-**Languages:**  
-Python | C | C++
-
-**Tools & Technologies:**  
-Git | GitHub | Linux | VS Code | OpenCV
-
----
-
-## 📌 Notable Projects
-
-🔐 **File Encryptor** – Secure file encryption tool  
-🔎 **Port Scanner** – CLI-based network scanner  
-🧠 **Face Detection** – Computer vision project  
-🔑 **Classical Cipher Tool** – Encryption algorithm implementations  
+- Web Application Penetration Testing
+- Network Scanning & Enumeration
+- Vulnerability Assessment
+- Privilege Escalation Techniques
+- Password Cracking Concepts
+- Cryptographic Attacks (RSA, hashing weaknesses)
 
 ---
 
-## 📈 Currently
+## 🛠️ Security Tools & Technologies
 
-- Contributing to open-source repositories
-- Improving Data Structures & Algorithms
-- Building security-focused tools
+### 🔎 Scanning & Enumeration
+- Nmap
+- Wireshark
+- Burp Suite
+- Gobuster
+
+### 💣 Exploitation
+- Metasploit
+- SQLMap
+- Hydra
+
+### 🧪 Development
+- Python (Security scripting)
+- Bash scripting
+- C/C++ (Low-level understanding)
+- REST API security
 
 ---
 
-## 🤝 Let's Collaborate
+## 🧰 Security Projects
 
-I'm open to contributing to:
-- Beginner-friendly open-source projects
-- Security & backend repositories
-- Python-based tools
+### 🔹 Custom Port Scanner (Python)
+- Multi-threaded scanning
+- Service detection
+- Banner grabbing
 
-📫 Reach me via GitHub discussions or issues.
+### 🔹 Web Vulnerability Scanner
+- SQLi detection
+- XSS detection
+- Automated payload injection
+
+### 🔹 RSA Encryption & Decryption Tool
+- Implemented public-key cryptography
+- Demonstrated cryptographic vulnerabilities
+
+### 🔹 Password Strength Analyzer
+- Checks entropy
+- Detects weak patterns
+- Dictionary attack simulation
+
+---
+
+## 🏴‍☠️ Labs & Practice
+
+- TryHackMe
+- Hack The Box
+- Capture The Flag (CTFs)
+
+---
+
+## 📚 Currently Learning
+
+- Advanced Exploit Development
+- Active Directory Attacks
+- Cloud Security (AWS Security)
+- Red Teaming Methodologies
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: [Your Link]
+- Email: your.email@example.com
+
+---
+
+⚠️ All projects are for educational and ethical purposes only.
