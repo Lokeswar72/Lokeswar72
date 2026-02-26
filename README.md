@@ -1,30 +1,58 @@
-# 👋 Hi, I’m Lokeswar Reddy
+# 👋 Hi, I'm Lokeswar Reddy
 
-🎓 Computer Science student @ Manipal Institute of Technology  
-📍 Based in Bengaluru, India  
-📚 Learning: Cybersecurity, Python & AI/ML  
-💻 Interests: Secure coding, encryption, algorithms  
-
----
-
-## 🛠️ Skills
-- **Languages:** Python, C, C++
-- **Tech:** Cryptography, Web Dev, Port Scanning, CLI tools
-- **Tools:** Git, VS Code, Flask/Django (optional if known)
+🎓 Computer Science Student  
+🔐 Interested in Cybersecurity & Secure Systems  
+🤖 Exploring AI/ML  
+💻 Passionate about building secure and efficient software  
 
 ---
 
-## 🚀 Projects
-Here are some highlights:
-- 🔐 **file-encryptor** — AES-256 encryption tool in Python  
-- 🧠 **face-detection-** — A Python face detection project  
-- 💪 **PasswordAnalyzer** — Web password strength checker
+## 🚀 About Me
 
-*(More details in pinned repos below)*
+- Strong interest in encryption & cybersecurity tools  
+- Love building CLI tools and security-based projects  
+- Actively preparing for SDE roles  
+- Open to open-source contributions  
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages:**  
+Python | C | C++  
+
+**Domains:**  
+Cybersecurity | Encryption | AI/ML | Backend Development  
+
+**Tools:**  
+Git | VS Code | Linux | GitHub  
+
+---
+
+## 🔥 Featured Projects
+
+🔐 **File Encryptor**  
+Python-based encryption tool for secure file storage  
+
+🧠 **Face Detection**  
+Computer vision project using OpenCV  
+
+🔎 **Port Scanner**  
+CLI tool to scan open ports  
+
+🔑 **Classical Cipher Tool**  
+Implements traditional encryption techniques  
+
+---
+
+## 📈 Currently Working On
+
+- Improving Data Structures & Algorithms  
+- Contributing to Open Source  
+- Building more real-world backend projects  
 
 ---
 
 ## 📫 Connect With Me
-- 🔗 GitHub: https://github.com/Lokeswar72  
-- 📩 Email: `<your.email@example.com>` (optional)  
-- 🔗 LinkedIn: `<Your LinkedIn URL>` (optional)
+
+GitHub: https://github.com/Lokeswar72  
