@@ -87,7 +87,7 @@
 
 ## 📫 Connect With Me
 
-- LinkedIn: [Your Link]
+- LinkedIn: https://www.linkedin.com/in/lokeswar-reddy-basireddy/
 - Email: your.email@example.com
 
 ---
