@@ -1,58 +1,56 @@
 # 👋 Hi, I'm Lokeswar Reddy
 
-🎓 Computer Science Student  
-🔐 Interested in Cybersecurity & Secure Systems  
-🤖 Exploring AI/ML  
-💻 Passionate about building secure and efficient software  
+🚀 Open Source Enthusiast | Cybersecurity Explorer | SDE Aspirant  
+💻 Passionate about building secure and efficient systems  
+🔍 Interested in contributing to impactful open-source projects  
 
 ---
 
-## 🚀 About Me
+## 🌍 Open Source Focus
 
-- Strong interest in encryption & cybersecurity tools  
-- Love building CLI tools and security-based projects  
-- Actively preparing for SDE roles  
-- Open to open-source contributions  
+I am actively contributing to open-source projects and continuously improving my skills through collaboration, code reviews, and real-world problem solving.
+
+### 🎯 Areas of Interest
+- Cybersecurity tools
+- Encryption & Cryptography
+- Backend Development
+- AI/ML systems
+- System-level programming
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠 Tech Stack
 
 **Languages:**  
-Python | C | C++  
+Python | C | C++
 
-**Domains:**  
-Cybersecurity | Encryption | AI/ML | Backend Development  
-
-**Tools:**  
-Git | VS Code | Linux | GitHub  
+**Tools & Technologies:**  
+Git | GitHub | Linux | VS Code | OpenCV
 
 ---
 
-## 🔥 Featured Projects
+## 📌 Notable Projects
 
-🔐 **File Encryptor**  
-Python-based encryption tool for secure file storage  
-
-🧠 **Face Detection**  
-Computer vision project using OpenCV  
-
-🔎 **Port Scanner**  
-CLI tool to scan open ports  
-
-🔑 **Classical Cipher Tool**  
-Implements traditional encryption techniques  
+🔐 **File Encryptor** – Secure file encryption tool  
+🔎 **Port Scanner** – CLI-based network scanner  
+🧠 **Face Detection** – Computer vision project  
+🔑 **Classical Cipher Tool** – Encryption algorithm implementations  
 
 ---
 
-## 📈 Currently Working On
+## 📈 Currently
 
-- Improving Data Structures & Algorithms  
-- Contributing to Open Source  
-- Building more real-world backend projects  
+- Contributing to open-source repositories
+- Improving Data Structures & Algorithms
+- Building security-focused tools
 
 ---
 
-## 📫 Connect With Me
+## 🤝 Let's Collaborate
 
-GitHub: https://github.com/Lokeswar72  
+I'm open to contributing to:
+- Beginner-friendly open-source projects
+- Security & backend repositories
+- Python-based tools
+
+📫 Reach me via GitHub discussions or issues.
