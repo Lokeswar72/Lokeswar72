@@ -1,95 +1,96 @@
 <h1 align="center">Hi 👋, I'm Loki</h1>
-<h3 align="center">Cybersecurity Engineer | Pentester | Security Tool Developer</h3>
+<h3 align="center">Cybersecurity Student | Aspiring Pentester | Security Tool Developer</h3>
 
 ---
 
-## 🛡️ About Me
+## 👨‍🎓 About Me
 
-- 🔐 Passionate about Offensive Security & Ethical Hacking
-- 💻 Focused on Penetration Testing & Security Tool Development
-- 🧠 Strong foundation in Networking, Cryptography & System Security
-- 🚀 Preparing for Cybersecurity & Pentesting Roles
-- 🧩 Love breaking systems to make them secure
+- 🎓 Pre-final Year B.Tech Student  
+- 🏫 Manipal University Bengaluru  
+- 💻 Computer Science Engineering (Cybersecurity Specialization)  
+- 🔐 Strong interest in Offensive Security & Penetration Testing  
+- 🛠️ Building practical security tools and strengthening system-level understanding  
+
+I am passionate about identifying vulnerabilities, understanding attack vectors, and developing secure systems. My goal is to work in roles focused on penetration testing, vulnerability research, and security engineering.
 
 ---
 
-## ⚔️ Offensive Security Skills
+## ⚔️ Technical Skills
 
-- Web Application Penetration Testing
-- Network Scanning & Enumeration
+### 🔐 Cybersecurity
+- Web Application Penetration Testing (Basics)
 - Vulnerability Assessment
-- Privilege Escalation Techniques
-- Password Cracking Concepts
-- Cryptographic Attacks (RSA, hashing weaknesses)
+- Network Scanning & Enumeration
+- Cryptography (RSA, Hashing Concepts)
+- Basic Reverse Engineering Concepts
 
----
-
-## 🛠️ Security Tools & Technologies
-
-### 🔎 Scanning & Enumeration
+### 🛠️ Security Tools
 - Nmap
 - Wireshark
-- Burp Suite
-- Gobuster
-
-### 💣 Exploitation
-- Metasploit
+- Burp Suite (Community Edition)
+- Metasploit (Basic usage)
 - SQLMap
-- Hydra
 
-### 🧪 Development
-- Python (Security scripting)
+### 💻 Programming
+- Python (Security scripting & automation)
+- C++
 - Bash scripting
-- C/C++ (Low-level understanding)
-- REST API security
+- Basic JavaScript
+
+### 🌐 Concepts
+- OSI & TCP/IP Model
+- HTTP/HTTPS Internals
+- Linux System Fundamentals
+- Authentication & Authorization mechanisms
 
 ---
 
-## 🧰 Security Projects
+## 🚀 Projects
 
-### 🔹 Custom Port Scanner (Python)
+### 🔹 Python Port Scanner
 - Multi-threaded scanning
-- Service detection
 - Banner grabbing
+- Service detection
 
-### 🔹 Web Vulnerability Scanner
-- SQLi detection
-- XSS detection
-- Automated payload injection
+### 🔹 RSA Encryption & Decryption Implementation
+- Implemented public-key cryptography from scratch
+- Demonstrated working of key generation and encryption
 
-### 🔹 RSA Encryption & Decryption Tool
-- Implemented public-key cryptography
-- Demonstrated cryptographic vulnerabilities
+### 🔹 Basic Web Vulnerability Scanner
+- Input validation testing
+- SQL Injection detection (basic payload testing)
+- XSS detection concepts
 
-### 🔹 Password Strength Analyzer
-- Checks entropy
-- Detects weak patterns
-- Dictionary attack simulation
-
----
-
-## 🏴‍☠️ Labs & Practice
-
-- TryHackMe
-- Hack The Box
-- Capture The Flag (CTFs)
+### 🔹 Password Strength Checker
+- Entropy-based strength analysis
+- Weak password pattern detection
 
 ---
 
-## 📚 Currently Learning
+## 🧠 Currently Learning
 
-- Advanced Exploit Development
-- Active Directory Attacks
-- Cloud Security (AWS Security)
-- Red Teaming Methodologies
-
----
-
-## 📫 Connect With Me
-
-- LinkedIn: https://www.linkedin.com/in/lokeswar-reddy-basireddy/
-- Email: your.email@example.com
+- Advanced Web Exploitation
+- Active Directory Basics
+- Privilege Escalation Techniques
+- Secure Coding Practices
+- Cloud Security Fundamentals
 
 ---
 
-⚠️ All projects are for educational and ethical purposes only.
+## 📊 Goals for 2026
+
+- Contribute to open-source security tools
+- Complete advanced penetration testing labs
+- Build 3–5 real-world security-focused projects
+- Prepare for cybersecurity internships
+
+---
+
+## 📫 Contact
+
+📧 Email: travelgumyt@gmail.com  
+🔗 LinkedIn: https://www.linkedin.com/in/lokeswar-reddy-basireddy/
+
+---
+
+⚠️ All projects are developed for educational and ethical purposes only.
